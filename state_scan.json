@@ -1,0 +1,11 @@
+{
+ "alerted": {
+  "setup|DIS|breakout|2026-11-30": "2026-12-01",
+  "setup|TMO|pullback|2026-11-30": "2026-12-01",
+  "setup|NET|breakout|2026-12-03": "2026-12-04",
+  "setup|PANW|breakout|2026-12-03": "2026-12-04",
+  "setup|CRWD|breakout|2026-12-03": "2026-12-04",
+  "setup|ZS|breakout|2026-12-03": "2026-12-04",
+  "setup|ABBV|pullback|2026-12-04": "2026-12-05"
+ }
+}

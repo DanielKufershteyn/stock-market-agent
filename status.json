@@ -1,0 +1,21 @@
+{
+ "updated": "2026-12-05T13:42:01+00:00",
+ "phase": "closed",
+ "live": 0,
+ "hot": 0,
+ "new_news": 60,
+ "recs": 0,
+ "alerts_sent": 0,
+ "rss": {
+  "ZeroHedge": 4,
+  "CNBC Top News": 9,
+  "CNBC Finance": 2,
+  "MarketWatch": 3,
+  "Yahoo Finance": "error",
+  "Seeking Alpha": 2,
+  "Federal Reserve": 1
+ },
+ "llm": [
+  "gemini"
+ ]
+}
