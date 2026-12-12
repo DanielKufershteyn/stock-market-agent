@@ -1,0 +1,9 @@
+{
+ "alerted": {
+  "setup|PYPL|pullback|2026-12-08": "2026-12-08",
+  "setup|CMG|breakout|2026-12-09": "2026-12-10",
+  "setup|SHOP|breakout|2026-12-11": "2026-12-12",
+  "setup|LNG|pullback|2026-12-11": "2026-12-12",
+  "setup|MRNA|pullback|2026-12-11": "2026-12-12"
+ }
+}

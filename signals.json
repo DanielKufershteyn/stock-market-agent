@@ -1,0 +1,213 @@
+{
+ "updated": "2026-12-12T06:00:12+00:00",
+ "signals": [
+  {
+   "ticker": "SHOP",
+   "group": "software",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 80,
+   "close": 161.28,
+   "rsi": 61.0,
+   "vol_ratio": 11.44,
+   "rel_strength_3m": 27.5,
+   "last_bar": "2026-12-11",
+   "plan": {
+    "entry": 161.28,
+    "entry_zone": [
+     159.04,
+     162.18
+    ],
+    "stop": 147.83,
+    "target": 193.54,
+    "stop_pct": 8.3,
+    "target_pct": 20.0,
+    "rr": 2.4,
+    "atr": 8.97,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 17,
+     "win_rate": 29.4,
+     "avg_ret_pct": 0.4,
+     "avg_r": 0.08,
+     "profit_factor": 1.07,
+     "max_dd_pct": -24.1
+    },
+    "in": {
+     "n": 13,
+     "win_rate": 30.8,
+     "avg_ret_pct": 0.54,
+     "avg_r": 0.07,
+     "profit_factor": 1.1,
+     "max_dd_pct": -24.1
+    },
+    "out": {
+     "n": 4,
+     "win_rate": 25.0,
+     "avg_ret_pct": -0.07,
+     "avg_r": 0.09,
+     "profit_factor": 0.99,
+     "max_dd_pct": -19.6
+    }
+   }
+  },
+  {
+   "ticker": "LNG",
+   "group": "energy",
+   "setup": "pullback",
+   "desc": "Uptrend pulling back to the 20-day average, RSI cooled off",
+   "score": 72,
+   "close": 309.21,
+   "rsi": 50.2,
+   "vol_ratio": 1.53,
+   "rel_strength_3m": 20.1,
+   "last_bar": "2026-12-11",
+   "plan": {
+    "entry": 309.21,
+    "entry_zone": [
+     307.0,
+     310.09
+    ],
+    "stop": 290.66,
+    "target": 371.05,
+    "stop_pct": 6.0,
+    "target_pct": 20.0,
+    "rr": 3.33,
+    "atr": 8.82,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 13,
+     "win_rate": 61.5,
+     "avg_ret_pct": 3.28,
+     "avg_r": 0.54,
+     "profit_factor": 2.56,
+     "max_dd_pct": -13.1
+    },
+    "in": {
+     "n": 7,
+     "win_rate": 71.4,
+     "avg_ret_pct": 4.29,
+     "avg_r": 0.7,
+     "profit_factor": 4.43,
+     "max_dd_pct": -6.2
+    },
+    "out": {
+     "n": 6,
+     "win_rate": 50.0,
+     "avg_ret_pct": 2.11,
+     "avg_r": 0.35,
+     "profit_factor": 1.68,
+     "max_dd_pct": -6.2
+    }
+   }
+  },
+  {
+   "ticker": "MRNA",
+   "group": "biotech",
+   "setup": "pullback",
+   "desc": "Uptrend pulling back to the 20-day average, RSI cooled off",
+   "score": 70,
+   "close": 235.11,
+   "rsi": 50.7,
+   "vol_ratio": 1.18,
+   "rel_strength_3m": 67.4,
+   "last_bar": "2026-12-11",
+   "plan": {
+    "entry": 235.11,
+    "entry_zone": [
+     230.75,
+     236.85
+    ],
+    "stop": 208.97,
+    "target": 282.13,
+    "stop_pct": 11.1,
+    "target_pct": 20.0,
+    "rr": 1.8,
+    "atr": 17.43,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 5,
+     "win_rate": 60.0,
+     "avg_ret_pct": 7.94,
+     "avg_r": 0.68,
+     "profit_factor": 3.02,
+     "max_dd_pct": -10.4
+    },
+    "in": {
+     "n": 2,
+     "win_rate": 50.0,
+     "avg_ret_pct": 5.26,
+     "avg_r": 0.88,
+     "profit_factor": 2.14,
+     "max_dd_pct": 0.0
+    },
+    "out": {
+     "n": 3,
+     "win_rate": 66.7,
+     "avg_ret_pct": 9.73,
+     "avg_r": 0.55,
+     "profit_factor": 3.8,
+     "max_dd_pct": 0.0
+    }
+   }
+  },
+  {
+   "ticker": "HD",
+   "group": "consumer",
+   "setup": "pullback",
+   "desc": "Uptrend pulling back to the 20-day average, RSI cooled off",
+   "score": 68,
+   "close": 346.02,
+   "rsi": 51.9,
+   "vol_ratio": 0.8,
+   "rel_strength_3m": 19.1,
+   "last_bar": "2026-12-11",
+   "plan": {
+    "entry": 346.02,
+    "entry_zone": [
+     344.0,
+     346.83
+    ],
+    "stop": 325.26,
+    "target": 415.22,
+    "stop_pct": 6.0,
+    "target_pct": 20.0,
+    "rr": 3.33,
+    "atr": 8.06,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 7,
+     "win_rate": 28.6,
+     "avg_ret_pct": -0.96,
+     "avg_r": -0.16,
+     "profit_factor": 0.72,
+     "max_dd_pct": -11.2
+    },
+    "in": {
+     "n": 6,
+     "win_rate": 33.3,
+     "avg_ret_pct": -0.99,
+     "avg_r": -0.17,
+     "profit_factor": 0.74,
+     "max_dd_pct": -10.5
+    },
+    "out": {
+     "n": 1,
+     "win_rate": 0.0,
+     "avg_ret_pct": -0.73,
+     "avg_r": -0.12,
+     "profit_factor": 0.0,
+     "max_dd_pct": 0.0
+    }
+   }
+  }
+ ]
+}
