@@ -1,0 +1,463 @@
+{
+ "updated": "2026-12-19T00:48:01+00:00",
+ "signals": [
+  {
+   "ticker": "AVGO",
+   "group": "semis_ai",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 78,
+   "close": 391.05,
+   "rsi": 67.5,
+   "vol_ratio": 2.89,
+   "rel_strength_3m": 13.8,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 391.05,
+    "entry_zone": [
+     386.32,
+     392.94
+    ],
+    "stop": 362.69,
+    "target": 469.26,
+    "stop_pct": 7.3,
+    "target_pct": 20.0,
+    "rr": 2.76,
+    "atr": 18.91,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 13,
+     "win_rate": 53.8,
+     "avg_ret_pct": 3.89,
+     "avg_r": 0.66,
+     "profit_factor": 2.22,
+     "max_dd_pct": -16.1
+    },
+    "in": {
+     "n": 10,
+     "win_rate": 60.0,
+     "avg_ret_pct": 5.95,
+     "avg_r": 0.99,
+     "profit_factor": 3.4,
+     "max_dd_pct": -12.0
+    },
+    "out": {
+     "n": 3,
+     "win_rate": 33.3,
+     "avg_ret_pct": -2.97,
+     "avg_r": -0.43,
+     "profit_factor": 0.47,
+     "max_dd_pct": -16.1
+    }
+   }
+  },
+  {
+   "ticker": "MA",
+   "group": "payments",
+   "setup": "pullback",
+   "desc": "Uptrend pulling back to the 20-day average, RSI cooled off",
+   "score": 78,
+   "close": 654.8,
+   "rsi": 51.3,
+   "vol_ratio": 2.7,
+   "rel_strength_3m": 21.5,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 654.8,
+    "entry_zone": [
+     651.52,
+     656.11
+    ],
+    "stop": 615.51,
+    "target": 785.76,
+    "stop_pct": 6.0,
+    "target_pct": 20.0,
+    "rr": 3.33,
+    "atr": 13.11,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 7,
+     "win_rate": 57.1,
+     "avg_ret_pct": 0.64,
+     "avg_r": 0.11,
+     "profit_factor": 1.68,
+     "max_dd_pct": -6.4
+    },
+    "in": {
+     "n": 4,
+     "win_rate": 75.0,
+     "avg_ret_pct": 1.51,
+     "avg_r": 0.25,
+     "profit_factor": 59.04,
+     "max_dd_pct": -0.1
+    },
+    "out": {
+     "n": 3,
+     "win_rate": 33.3,
+     "avg_ret_pct": -0.52,
+     "avg_r": -0.09,
+     "profit_factor": 0.76,
+     "max_dd_pct": -6.4
+    }
+   }
+  },
+  {
+   "ticker": "PLTR",
+   "group": "software",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 75,
+   "close": 204.26,
+   "rsi": 67.6,
+   "vol_ratio": 2.08,
+   "rel_strength_3m": 17.5,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 204.26,
+    "entry_zone": [
+     202.0,
+     205.16
+    ],
+    "stop": 190.71,
+    "target": 245.11,
+    "stop_pct": 6.6,
+    "target_pct": 20.0,
+    "rr": 3.02,
+    "atr": 9.03,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 21,
+     "win_rate": 28.6,
+     "avg_ret_pct": 0.45,
+     "avg_r": 0.03,
+     "profit_factor": 1.09,
+     "max_dd_pct": -32.7
+    },
+    "in": {
+     "n": 14,
+     "win_rate": 35.7,
+     "avg_ret_pct": 1.96,
+     "avg_r": 0.31,
+     "profit_factor": 1.38,
+     "max_dd_pct": -32.7
+    },
+    "out": {
+     "n": 7,
+     "win_rate": 14.3,
+     "avg_ret_pct": -2.57,
+     "avg_r": -0.53,
+     "profit_factor": 0.52,
+     "max_dd_pct": -23.1
+    }
+   }
+  },
+  {
+   "ticker": "ANET",
+   "group": "semis_ai",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 74,
+   "close": 226.2,
+   "rsi": 68.2,
+   "vol_ratio": 1.9,
+   "rel_strength_3m": 16.1,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 226.2,
+    "entry_zone": [
+     223.19,
+     227.4
+    ],
+    "stop": 208.13,
+    "target": 271.44,
+    "stop_pct": 8.0,
+    "target_pct": 20.0,
+    "rr": 2.5,
+    "atr": 12.05,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 17,
+     "win_rate": 23.5,
+     "avg_ret_pct": -0.48,
+     "avg_r": -0.08,
+     "profit_factor": 0.9,
+     "max_dd_pct": -38.0
+    },
+    "in": {
+     "n": 12,
+     "win_rate": 16.7,
+     "avg_ret_pct": -2.32,
+     "avg_r": -0.38,
+     "profit_factor": 0.57,
+     "max_dd_pct": -38.0
+    },
+    "out": {
+     "n": 5,
+     "win_rate": 40.0,
+     "avg_ret_pct": 3.95,
+     "avg_r": 0.62,
+     "profit_factor": 1.99,
+     "max_dd_pct": -12.0
+    }
+   }
+  },
+  {
+   "ticker": "LMT",
+   "group": "defense",
+   "setup": "pullback",
+   "desc": "Uptrend pulling back to the 20-day average, RSI cooled off",
+   "score": 74,
+   "close": 601.16,
+   "rsi": 51.7,
+   "vol_ratio": 1.99,
+   "rel_strength_3m": 18.9,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 601.16,
+    "entry_zone": [
+     597.31,
+     602.7
+    ],
+    "stop": 565.09,
+    "target": 721.39,
+    "stop_pct": 6.0,
+    "target_pct": 20.0,
+    "rr": 3.33,
+    "atr": 15.39,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 3,
+     "win_rate": 33.3,
+     "avg_ret_pct": 2.99,
+     "avg_r": 0.5,
+     "profit_factor": 1.83,
+     "max_dd_pct": -4.5
+    },
+    "in": {
+     "n": 3,
+     "win_rate": 33.3,
+     "avg_ret_pct": 2.99,
+     "avg_r": 0.5,
+     "profit_factor": 1.83,
+     "max_dd_pct": -4.5
+    },
+    "out": {
+     "n": 0
+    }
+   }
+  },
+  {
+   "ticker": "PANW",
+   "group": "software",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 73,
+   "close": 487.45,
+   "rsi": 70.0,
+   "vol_ratio": 1.65,
+   "rel_strength_3m": 37.1,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 487.45,
+    "entry_zone": [
+     481.14,
+     489.97
+    ],
+    "stop": 449.59,
+    "target": 584.94,
+    "stop_pct": 7.8,
+    "target_pct": 20.0,
+    "rr": 2.57,
+    "atr": 25.24,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 13,
+     "win_rate": 38.5,
+     "avg_ret_pct": 0.19,
+     "avg_r": 0.06,
+     "profit_factor": 1.04,
+     "max_dd_pct": -37.8
+    },
+    "in": {
+     "n": 9,
+     "win_rate": 44.4,
+     "avg_ret_pct": -0.19,
+     "avg_r": -0.03,
+     "profit_factor": 0.97,
+     "max_dd_pct": -33.1
+    },
+    "out": {
+     "n": 4,
+     "win_rate": 25.0,
+     "avg_ret_pct": 1.02,
+     "avg_r": 0.27,
+     "profit_factor": 1.26,
+     "max_dd_pct": -8.5
+    }
+   }
+  },
+  {
+   "ticker": "CEG",
+   "group": "clean_power",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 72,
+   "close": 273.67,
+   "rsi": 60.3,
+   "vol_ratio": 2.32,
+   "rel_strength_3m": 10.5,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 273.67,
+    "entry_zone": [
+     270.67,
+     274.87
+    ],
+    "stop": 255.69,
+    "target": 328.4,
+    "stop_pct": 6.6,
+    "target_pct": 20.0,
+    "rr": 3.04,
+    "atr": 11.98,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 11,
+     "win_rate": 54.5,
+     "avg_ret_pct": 5.69,
+     "avg_r": 0.87,
+     "profit_factor": 2.91,
+     "max_dd_pct": -13.7
+    },
+    "in": {
+     "n": 11,
+     "win_rate": 54.5,
+     "avg_ret_pct": 5.69,
+     "avg_r": 0.87,
+     "profit_factor": 2.91,
+     "max_dd_pct": -13.7
+    },
+    "out": {
+     "n": 0
+    }
+   }
+  },
+  {
+   "ticker": "PL",
+   "group": "space",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 38,
+   "close": 13.23,
+   "rsi": 58.1,
+   "vol_ratio": 1.7,
+   "rel_strength_3m": -16.5,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 13.23,
+    "entry_zone": [
+     12.99,
+     13.33
+    ],
+    "stop": 11.77,
+    "target": 15.88,
+    "stop_pct": 11.0,
+    "target_pct": 20.0,
+    "rr": 1.82,
+    "atr": 0.97,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 16,
+     "win_rate": 31.2,
+     "avg_ret_pct": -0.09,
+     "avg_r": -0.03,
+     "profit_factor": 0.99,
+     "max_dd_pct": -37.9
+    },
+    "in": {
+     "n": 12,
+     "win_rate": 33.3,
+     "avg_ret_pct": 0.88,
+     "avg_r": 0.06,
+     "profit_factor": 1.14,
+     "max_dd_pct": -37.9
+    },
+    "out": {
+     "n": 4,
+     "win_rate": 25.0,
+     "avg_ret_pct": -2.99,
+     "avg_r": -0.28,
+     "profit_factor": 0.62,
+     "max_dd_pct": -22.0
+    }
+   }
+  },
+  {
+   "ticker": "RGTI",
+   "group": "quantum",
+   "setup": "breakout",
+   "desc": "Close above the prior 20-day high on strong volume",
+   "score": 38,
+   "close": 13.21,
+   "rsi": 64.2,
+   "vol_ratio": 1.57,
+   "rel_strength_3m": -14.1,
+   "last_bar": "2026-12-18",
+   "plan": {
+    "entry": 13.21,
+    "entry_zone": [
+     12.94,
+     13.32
+    ],
+    "stop": 11.58,
+    "target": 15.85,
+    "stop_pct": 12.3,
+    "target_pct": 20.0,
+    "rr": 1.62,
+    "atr": 1.09,
+    "max_hold_days": 40
+   },
+   "backtest": {
+    "all": {
+     "n": 18,
+     "win_rate": 38.9,
+     "avg_ret_pct": -0.89,
+     "avg_r": 0.02,
+     "profit_factor": 0.9,
+     "max_dd_pct": -53.3
+    },
+    "in": {
+     "n": 14,
+     "win_rate": 35.7,
+     "avg_ret_pct": -2.46,
+     "avg_r": -0.09,
+     "profit_factor": 0.74,
+     "max_dd_pct": -53.3
+    },
+    "out": {
+     "n": 4,
+     "win_rate": 50.0,
+     "avg_ret_pct": 4.59,
+     "avg_r": 0.4,
+     "profit_factor": 1.87,
+     "max_dd_pct": -10.2
+    }
+   }
+  }
+ ]
+}

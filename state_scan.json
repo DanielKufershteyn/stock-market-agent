@@ -1,0 +1,13 @@
+{
+ "alerted": {
+  "setup|ABNB|pullback|2026-12-15": "2026-12-17",
+  "setup|CMG|pullback|2026-12-15": "2026-12-17",
+  "setup|SPOT|pullback|2026-12-15": "2026-12-17",
+  "setup|AVGO|breakout|2026-12-18": "2026-12-19",
+  "setup|MA|pullback|2026-12-18": "2026-12-19",
+  "setup|PLTR|breakout|2026-12-18": "2026-12-19",
+  "setup|ANET|breakout|2026-12-18": "2026-12-19",
+  "setup|LMT|pullback|2026-12-18": "2026-12-19",
+  "setup|PANW|breakout|2026-12-18": "2026-12-19"
+ }
+}
